@@ -61,6 +61,31 @@ Deletes a resource consumption service instance.
         BROKER_PASSWORD: pass
     ```
 
+1. Create security group (**if needed**)
+
+    The broker requires access to Cloud Foundry API. **If your Cloud Foundry deployment is not using
+    LB, but rather ha_proxy with a floating IP from a private network** you would need to allow access to it.
+    This can be configured in a security group specified in groups.json file.
+
+    ```
+    [
+        {
+        "destination": "<floating_ip_address>",
+        "ports": "443",
+        "protocol": "tcp"
+        }
+    ]
+    ```
+
+    Then execute the following commands:
+
+    ```bash
+    cf create-security-group cf-api-access groups.json
+    cf bind-security-group cf-api-access <abacus-ext-cf-broker-org> <abacus-ext-cf-broker-space>
+    ```
+
+    where `abacus-ext-cf-broker-org` and `abacus-ext-cf-broker-space` are the org and space, where you are going to push the application.
+
 1. Run the following commands:
     ```bash
     cd lib/cf/broker
