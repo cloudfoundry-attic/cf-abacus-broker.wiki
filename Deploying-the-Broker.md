@@ -1,54 +1,63 @@
 The steps below describe the procedure for deploying the Abacus Broker.
 
+1. Clone the repo in your `workspace`:
+
+   ```bash
+   cd ~/workspace
+   git clone https://github.com/cloudfoundry-incubator/cf-abacus-broker.git
+   cd cf-abacus-broker
+   git submodule update --init --recursive
+   ```
+
 1. The following variables need to be changed in the `manifest.yml` with the proper values.
 
-```
-    CF_API: https://api
-    UAA_SERVER: https://uaa
-    PROVISIONING: https://abacus-provisioning-plugin
-    COLLECTOR: https://abacus-usage-collector
-    BROKER_USER: user
-    BROKER_PASSWORD: pass
-```
+   ```
+   CF_API: https://api
+   UAA_SERVER: https://uaa
+   PROVISIONING: https://abacus-provisioning-plugin
+   COLLECTOR: https://abacus-usage-collector
+   BROKER_USER: user
+   BROKER_PASSWORD: pass
+   ```
 
-2. Create a security group (_if needed_)
+1. Create a security group (_optional_)
 
-  a. The broker requires access to Cloud Foundry API. **If your Cloud Foundry deployment is not using LB, but rather 
+   The broker requires access to Cloud Foundry API. **If your Cloud Foundry deployment is not using LB, but rather 
   ha_proxy with a floating IP from a private network** you would need to allow access to it. This can be configured in a 
   security group specified in `groups.json` file.
 
-```
-[
-    {
-    "destination": "<floating_ip_address>",
-    "ports": "443",
-    "protocol": "tcp"
-    }
-]
-```
+   ```js
+   [
+       {
+          "destination": "<floating_ip_address>",
+          "ports": "443",
+          "protocol": "tcp"
+       }
+   ]
+   ```
 
-2. Execute the following commands:
+1. Execute the following commands:
 
-```js
-cf create-security-group cf-api-access groups.json
-cf bind-security-group cf-api-access <abacus-ext-cf-broker-org> <abacus-ext-cf-broker-space>
-```
+   ```js
+   cf create-security-group cf-api-access groups.json
+   cf bind-security-group cf-api-access <abacus-ext-cf-broker-org> <abacus-ext-cf-broker-space>
+   ```
 
-where `abacus-ext-cf-broker-org` and `abacus-ext-cf-broker-space` are the organization and space, where you are going to push the application.
+   where `abacus-ext-cf-broker-org` and `abacus-ext-cf-broker-space` are the organization and space, where you are going to push the application.
 
-3. Run the following commands:
+1. Run the following commands:
 
-```js
-cd lib/cf/broker
-npm run cfpack
-npm run cfpush
+   ```js
+   cd lib/cf/broker
+   npm run cfpack
+   npm run cfpush
 
-cf start abacus-ext-cf-broker
-cf create-service-broker abacus-ext-cf-broker $BROKER_USER $BROKER_PASSWORD https://abacus-ext-cf-broker.<domain>
-cf enable-service-access metering
-```
+   cf start abacus-ext-cf-broker
+   cf create-service-broker abacus-ext-cf-broker $BROKER_USER $BROKER_PASSWORD https://abacus-ext-cf-broker.<domain>
+   cf enable-service-access metering
+   ```
 
-where `$BROKER_USER` and `$BROKER_PASSWORD` are defined in the [manifest.yml](https://github.com/cloudfoundry-incubator/cf-abacus-broker/blob/mappings/lib/cf/broker/manifest.yml) and `<domain>` is the landscape apps domain.
+   where `$BROKER_USER` and `$BROKER_PASSWORD` are defined in the [manifest.yml](https://github.com/cloudfoundry-incubator/cf-abacus-broker/blob/mappings/lib/cf/broker/manifest.yml) and `<domain>` is the landscape apps domain.
 
 # Next Step
 
