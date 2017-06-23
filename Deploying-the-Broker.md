@@ -58,6 +58,7 @@ The steps below describe the procedure for deploying the Abacus Broker.
 
    ```js
    cd lib/cf/broker
+   npm install
    npm run cfpack
    npm run cfpush
 
