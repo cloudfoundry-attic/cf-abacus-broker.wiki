@@ -9,6 +9,15 @@ The steps below describe the procedure for deploying the Abacus Broker.
    git submodule update --init --recursive
    ```
 
+1. Build the project
+
+   ```bash
+   cd abacus/
+   npm run provision
+   cd ..
+   npm run provision
+   ```
+
 1. The following variables need to be changed in the `manifest.yml` with the proper values.
 
    ```
