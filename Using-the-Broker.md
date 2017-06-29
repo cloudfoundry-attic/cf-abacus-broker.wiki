@@ -7,7 +7,10 @@ This lists all the services available to your organization and space.
 With this step three empty plans will be created.
 
 * `cf bind-service <myapp> <myservice>`, where `<myapp>` is the name of your application.  
-This bind the service instance to your application.
+This binds the service instance to your application.
+
+* `cf service <myservice>`  
+A property called _dashboard_ will be displayed. The URL in that property is the place where the metering plan should be entered.
 
 * `cf restart <myapp>`  
 This enables your app to access the service instance.
