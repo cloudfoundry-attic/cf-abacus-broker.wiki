@@ -21,12 +21,22 @@ The steps below describe the procedure for deploying the Abacus Broker.
 1. The following variables need to be changed in the `manifest.yml` with the proper values.
 
    ```
-   CF_API: https://api
-   UAA_SERVER: https://uaa
-   PROVISIONING: https://abacus-provisioning-plugin
-   COLLECTOR: https://abacus-usage-collector
-   BROKER_USER: user
-   BROKER_PASSWORD: pass
+   API: https://api.<mydomain>.com:443
+   AUTH_SERVER: https://uaa.<mydomain>.com
+   BROKER_USER: <user>
+   BROKER_PASSWORD: <password>
+   COLLECTOR: abacus-usage-collector
+   CONF: <abacus profile>
+   DASHBOARD_CLIENT_ID: dashboard
+   DASHBOARD_CLIENT_SECRET: secret
+   DASHBOARD_REDIRECT_URI: https://*abacus-service-dashboard.<mydomain>/manage/instances/*
+   DASHBOARD_URI: https://abacus-service-dashboard.<mydomain>/manage/instances/
+   DEBUG: e-abacus-*
+   EUREKA: abacus-eureka-plugin
+   NODE_MODULES_CACHE: false
+   PROVISIONING: abacus-provisioning-plugin
+   SERVICE_BROKER_CLIENT_ID: abacus-broker
+   SERVICE_BROKER_CLIENT_SECRET: <secret>
    ```
 
 1. Create a security group (_optional_)
