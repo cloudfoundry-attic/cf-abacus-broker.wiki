@@ -64,6 +64,13 @@ The steps below describe the procedure for deploying the Abacus Broker.
 
    where `abacus-ext-cf-broker-org` and `abacus-ext-cf-broker-space` are the organization and space, where you are going to push the application.
 
+1. Create UAA client
+
+   ```bash
+   uaac client add abacus-broker -s pass --authorized_grant_types client_credentials --authorities clients.admin,clients.write --scope clients.write,clients.admin
+   uaac client add abacus-broker -s pass --authorized_grant_types authorization_code,refresh_token --redirect_uri 'https://*abacus-service-dashboard.<mydomain>/manage/instances/*' --authorities abacus.usage.read,abacus.usage.write,uaa.none --scope openid,cloud_controller_service_permissions.read,cloud_controller.read,abacus.usage.read,abacus.usage.write
+   ```
+
 1. Run the following commands:
 
    ```js
