@@ -87,6 +87,8 @@ The steps below describe the procedure for deploying the Abacus Broker.
    cf start abacus-ext-cf-broker
    cf create-service-broker abacus-ext-cf-broker $BROKER_USER $BROKER_PASSWORD https://abacus-ext-cf-broker.<domain>
    cf enable-service-access metering
+
+   cf start abacus-service-dashboard
    ```
 
    where `$BROKER_USER` and `$BROKER_PASSWORD` are defined in the [manifest.yml](https://github.com/cloudfoundry-incubator/cf-abacus-broker/blob/mappings/lib/cf/broker/manifest.yml) and `<domain>` is the landscape apps domain.
