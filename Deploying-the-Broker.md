@@ -18,7 +18,7 @@ The steps below describe the procedure for deploying the Abacus Broker.
    npm run provision
    ```
 
-1. The following variables need to be changed in the `manifest.yml` with the proper values.
+1. Change the broker's `manifest.yml` by changing the values below:
 
    ```
    API: https://api.<mydomain>.com:443
@@ -37,6 +37,19 @@ The steps below describe the procedure for deploying the Abacus Broker.
    PROVISIONING: abacus-provisioning-plugin
    SERVICE_BROKER_CLIENT_ID: abacus-broker
    SERVICE_BROKER_CLIENT_SECRET: <secret>
+   ```
+
+1. Change the dashboard `manifest.yml` using these values:
+
+   ```
+   AUTH_SERVER: https://uaa.<mydomain>.com
+   CF_CLIENT_ID: dashboard
+   CF_CLIENT_SECRET: secret
+   CF_COOKIE_SECRET: <cookie secret>
+   CONF: <abacus profile>
+   DEBUG: abacus-*
+   NODE_TLS_REJECT_UNAUTHORIZED: 0
+   PROVISIONING: abacus-provisioning-plugin
    ```
 
 1. Create a security group (_optional_)
