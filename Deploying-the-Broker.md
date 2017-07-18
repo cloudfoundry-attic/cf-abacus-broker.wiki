@@ -64,7 +64,9 @@ The steps below describe the procedure for deploying the Abacus Broker.
 
    where `abacus-ext-cf-broker-org` and `abacus-ext-cf-broker-space` are the organization and space, where you are going to push the application.
 
-1. Create UAA client
+1. Create UAA clients
+
+   We need to add UAA clients for Broker and Dashboard applications:
 
    ```bash
    uaac client add abacus-broker -s <secret> --authorized_grant_types client_credentials --authorities clients.admin,clients.write --scope clients.write,clients.admin
