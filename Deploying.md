@@ -27,8 +27,8 @@ The steps below describe the procedure for deploying the Abacus Broker.
    BROKER_PASSWORD: <password>
    COLLECTOR: abacus-usage-collector
    CONF: <abacus profile>
-   DASHBOARD_CLIENT_ID: dashboard
-   DASHBOARD_CLIENT_SECRET: secret
+   DASHBOARD_CLIENT_ID: abacus-service-dashboard
+   DASHBOARD_CLIENT_SECRET: <secret>
    DASHBOARD_REDIRECT_URI: https://*abacus-service-dashboard.<mydomain>/manage/instances/*
    DASHBOARD_URI: https://abacus-service-dashboard.<mydomain>/manage/instances/
    DEBUG: e-abacus-*
@@ -43,8 +43,8 @@ The steps below describe the procedure for deploying the Abacus Broker.
 
    ```
    AUTH_SERVER: https://uaa.<mydomain>.com
-   CF_CLIENT_ID: dashboard
-   CF_CLIENT_SECRET: secret
+   CF_CLIENT_ID: abacus-service-dashboard
+   CF_CLIENT_SECRET: <secret>
    CF_COOKIE_SECRET: <cookie secret>
    CONF: <abacus profile>
    DEBUG: abacus-*
