@@ -1,32 +1,31 @@
 # Service instance
 
 ## Create
-The usual flow consists of the following commands:
-   ```bash
-   # List all the services available to your organization and space.
-   cf marketplace
 
-   # Create empty template plans. 
-   # <myservice> is the unique (per space) name of your service 
-   cf create-service metering standard <myservice>
+In order to create the service you need to run the following commands:
 
-   # Bind the service instance to your application
-   cf bind-service <myapp> <myservice>
+* `cf marketplace`  
+This lists all the services available to your organization and space.
 
-   # Update your app environment
-   cf restart <myapp>
-   ```
+* `cf create-service metering standard <myservice>`, where `<myservice>` is the name of your service. The service name has to be unique for your space.   
+With this step three empty plans will be created.
+
+* `cf bind-service <myapp> <myservice>`, where `<myapp>` is the name of your application.  
+This binds the service instance to your application.
+
+* `cf restart <myapp>`  
+This updates your environment and enables your app to access the service instance.
+
 
 ## Delete
-Execute these commands:
-   ```bash
-   # Remove the credentials created for your application
-   # from the _VCAP_SERVICES_ environment variable
-   cf unbind-service <myapp> <myservice>
 
-   # Unbind the service instance from all apps and deletes it
-   cf delete-service metering standard <myservice>
-   ```
+In order to delete the service you need to execute the following commands:
+
+* `cf unbind-service <myapp> <myservice>`   
+Removes the credentials created for your application from the _VCAP_SERVICES_ environment variable.
+
+* `cf delete-service metering standard <myservice>`  
+Unbinds the service instance from all apps and deletes it.
 
 # Dashboard
 The Abacus Service dashboard offers the following features:
