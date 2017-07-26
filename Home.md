@@ -10,6 +10,6 @@ The Abacus Service dashboard provides user interface to define and manage the re
 
 # Next Steps:
 
-[Deploying](../Deploying)  
-[Using](../Using)  
+[Deploying](../wiki/Deploying)  
+[Using](../wiki/Using)  
 
