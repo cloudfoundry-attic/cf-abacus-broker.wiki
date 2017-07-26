@@ -60,7 +60,7 @@ The user/application will send its usage to the `collector_url`, using the UAA c
 # Next Steps:
 
 [Deploying the Broker](https://github.com/SAP/cf-abacus-broker/wiki/Deploying-the-Broker)  
-[Using the Broker](https://github.com/SAP/cf-abacus-broker/wiki/Using-the-Broker)
-[Deploying the Dashboard] (https://github.com/cloudfoundry-incubator/cf-abacus-broker/wiki/Deploying-the-Dashboard)
-[Using the Dashboard] (https://github.com/cloudfoundry-incubator/cf-abacus-broker/wiki/Using-the-Dashboard)
+[Using the Broker](https://github.com/SAP/cf-abacus-broker/wiki/Using-the-Broker)  
+[Deploying the Dashboard](https://github.com/cloudfoundry-incubator/cf-abacus-broker/wiki/Deploying-the-Dashboard)  
+[Using the Dashboard](https://github.com/cloudfoundry-incubator/cf-abacus-broker/wiki/Using-the-Dashboard)
 
