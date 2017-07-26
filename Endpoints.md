@@ -1,4 +1,4 @@
-# Endpoints
+# Overview
 
 * [GET /v2/catalog](#get-v2catalog)
 * [PUT /v2/service_instances/:instance_id](#put-v2service_instancesinstance_id)
