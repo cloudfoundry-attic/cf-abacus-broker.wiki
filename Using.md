@@ -2,13 +2,12 @@
 
 ## Create
 The usual flow consists of the following commands:
-
    ```bash
    # List all the services available to your organization and space.
    cf marketplace
 
    # Create empty template plans. 
-   # `<myservice>` is the unique (per space) name of your service 
+   # <myservice> is the unique (per space) name of your service 
    cf create-service metering standard <myservice>
 
    # Bind the service instance to your application
