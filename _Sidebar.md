@@ -1,5 +1,4 @@
 [Abacus Broker: Overview and Endpoints](https://github.com/cloudfoundry-incubator/cf-abacus-broker/wiki)
-  * [Deploying the Broker](https://github.com/cloudfoundry-incubator/cf-abacus-broker/wiki/Deploying-the-Broker)
+  * [Deploying](https://github.com/cloudfoundry-incubator/cf-abacus-broker/wiki/Deploying-the-Broker)
   * [Using the Broker](https://github.com/cloudfoundry-incubator/cf-abacus-broker/wiki/Using-the-Broker)  
-  * [Deploying the Dashboard](https://github.com/cloudfoundry-incubator/cf-abacus-broker/wiki/Deploying-the-Dashboard)  
   * [Using the Dashboard](https://github.com/cloudfoundry-incubator/cf-abacus-broker/wiki/Using-the-Dashboard)
