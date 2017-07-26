@@ -1,4 +1,4 @@
-[Abacus Broker: Overview](..)
+[Abacus Broker: Overview](../)
   * [Deploying](../Deploying)
   * [Using the Broker](../Using-the-Broker)  
   * [Using the Dashboard](../Using-the-Dashboard)
