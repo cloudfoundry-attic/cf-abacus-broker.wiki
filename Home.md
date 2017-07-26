@@ -10,7 +10,7 @@ The Abacus Service dashboard provides user interface to define and manage the re
 
 # Next Steps:
 
-[Deploying](../wiki/Deploying)  
-[Using](../wiki/Using)  
+[Deploying the Broker](../wiki/Deploying)  
+[Using the Broker](../wiki/Using)  
 [Endpoints](../wiki/Endpoints)
 
