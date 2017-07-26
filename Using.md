@@ -3,31 +3,31 @@
 ## Create
 The usual flow consists of the following commands:
 
-```bash
-# List all the services available to your organization and space.
-cf marketplace
+   ```bash
+   # List all the services available to your organization and space.
+   cf marketplace
 
-# Create empty template plans. 
-# `<myservice>` is the unique (per space) name of your service 
-cf create-service metering standard <myservice>
+   # Create empty template plans. 
+   # `<myservice>` is the unique (per space) name of your service 
+   cf create-service metering standard <myservice>
 
-# Bind the service instance to your application
-cf bind-service <myapp> <myservice>
+   # Bind the service instance to your application
+   cf bind-service <myapp> <myservice>
 
-# Update your app environment
-cf restart <myapp>
-```
+   # Update your app environment
+   cf restart <myapp>
+   ```
 
 ## Delete
 Execute these commands:
-```bash
-# Remove the credentials created for your application
-# from the _VCAP_SERVICES_ environment variable
-cf unbind-service <myapp> <myservice>
+   ```bash
+   # Remove the credentials created for your application
+   # from the _VCAP_SERVICES_ environment variable
+   cf unbind-service <myapp> <myservice>
 
-# Unbind the service instance from all apps and deletes it
-cf delete-service metering standard <myservice>
-```
+   # Unbind the service instance from all apps and deletes it
+   cf delete-service metering standard <myservice>
+   ```
 
 # Dashboard
 The Abacus Service dashboard offers the following features:
@@ -38,7 +38,7 @@ The Abacus Service dashboard offers the following features:
 
 ## Access
 
-⚠️ To use the service dashboard it is important to bind the application to the Abacus service instance. ⚠️ 
+🚨 To use the service dashboard first bind an application to your Abacus service instance. 🚨 
 
 1. To get the dashboard URL from CLI using following command:
    ```bash
