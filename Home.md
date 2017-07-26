@@ -10,8 +10,6 @@ The Abacus Service dashboard provides user interface to define and manage the re
 
 # Next Steps:
 
-[Deploying the Broker](https://github.com/SAP/cf-abacus-broker/wiki/Deploying-the-Broker)  
-[Using the Broker](https://github.com/SAP/cf-abacus-broker/wiki/Using-the-Broker)  
-[Deploying the Dashboard](https://github.com/cloudfoundry-incubator/cf-abacus-broker/wiki/Deploying-the-Dashboard)  
-[Using the Dashboard](https://github.com/cloudfoundry-incubator/cf-abacus-broker/wiki/Using-the-Dashboard)
+[Deploying](../Deploying)  
+[Using](../Using)  
 
