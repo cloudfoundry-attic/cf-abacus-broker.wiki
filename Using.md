@@ -1,11 +1,14 @@
-# Service instances
+# Service instance
+
+## Create
 The usual flow consists of the following commands:
 
 ```bash
 # List all the services available to your organization and space.
 cf marketplace
 
-# Create empty template plans. `<myservice>` is the unique (per space) name of your service 
+# Create empty template plans. 
+# `<myservice>` is the unique (per space) name of your service 
 cf create-service metering standard <myservice>
 
 # Bind the service instance to your application
@@ -15,11 +18,11 @@ cf bind-service <myapp> <myservice>
 cf restart <myapp>
 ```
 
-# Stop using service instance
-
+## Delete
 Execute these commands:
 ```bash
-# Remove the credentials created for your application from the _VCAP_SERVICES_ environment variable
+# Remove the credentials created for your application
+# from the _VCAP_SERVICES_ environment variable
 cf unbind-service <myapp> <myservice>
 
 # Unbind the service instance from all apps and deletes it
@@ -33,15 +36,19 @@ The Abacus Service dashboard offers the following features:
 * Maintain the required functions - [meter](https://github.com/cloudfoundry-incubator/cf-abacus/wiki/Functions#meter), [accumulate](https://github.com/cloudfoundry-incubator/cf-abacus/wiki/Functions#accumulate), [aggregate](https://github.com/cloudfoundry-incubator/cf-abacus/wiki/Functions#aggregate) and [summarize](https://github.com/cloudfoundry-incubator/cf-abacus/wiki/Functions#summarize) - for the Metric
 
 
-## How to use the service dashboard
+## Access
 
-__Note:__ To use the service dashboard it is important to bind the application to the Abacus service instance.
+⚠️ To use the service dashboard it is important to bind the application to the Abacus service instance. ⚠️ 
 
-1. Get the dashboard URL from CLI using following command:
+1. To get the dashboard URL from CLI using following command:
    ```bash
    cf service <service-instance-name>
    ```
-1. Log on using dashboard url. The dashboard shows the metering plan for the resource provider application that is bound to the service instance. The metering plan has a sample Measure and a sample Metric.
+1. Log on using dashboard url. 
+
+## Usage
+The dashboard shows the metering plan for the resource provider application that is bound to the service instance. The metering plan has a sample Measure and a sample Metric.
+
 1. Navigate to the metering plan to maintain the Measures and Metrics of the metering plan.
 1. On the Measures tab, the application developer can add/edit/delete the Measures for the metering plan.
 1. On the Metrics tab, the application developer can add/edit/delete the Metrics for the metering plan.
