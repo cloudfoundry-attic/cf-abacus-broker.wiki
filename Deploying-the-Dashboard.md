@@ -1,3 +1,5 @@
+The steps below describe the procedure for deploying the Abacus service dashboard:
+
 1. Change the [manifest.yml](https://github.com/cloudfoundry-incubator/cf-abacus-broker/blob/master/lib/cf/dashboard/manifest.yml) with appropriate values.
 
    * **API** Cloudfoundry API endpoint
@@ -16,9 +18,7 @@ CF_CLIENT_SECRET: secret
 CF_COOKIE_SECRET: secret
 PROVISIONING: abacus-provisioning-plugin
 ```
-2. UAA Client Definition
-
-Create a UAA client with the following definition:
+2. Create a UAA client with the following definition:
 
 ```
 scope: openid,cloud_controller_service_permissions.read,cloud_controller.read,abacus.usage.read,abacus.usage.write
