@@ -12,4 +12,5 @@ The Abacus Service dashboard provides user interface to define and manage the re
 
 [Deploying](../wiki/Deploying)  
 [Using](../wiki/Using)  
+[Endpoints](../wiki/Endpoints)
 
