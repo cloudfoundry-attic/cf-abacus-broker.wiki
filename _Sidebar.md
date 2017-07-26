@@ -1,5 +1,4 @@
 [Abacus Broker: Overview](../)
-  * [Deploying](../Deploying)
-  * [Using the Broker](../Using-the-Broker)  
-  * [Using the Dashboard](../Using-the-Dashboard)
-  * [Endpoints](../Endpoints)
+  * [Deploying](../wiki/Deploying)
+  * [Using the Broker](../wiki/Using)  
+  * [Endpoints](../wiki/Endpoints)
