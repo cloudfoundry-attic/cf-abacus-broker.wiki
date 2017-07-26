@@ -112,4 +112,4 @@ The steps below describe the procedure for deploying the Abacus Broker.
 
 # Next Step
 
-[Using the Project](/Using-the-Project)
+[Using the Project](https://github.com/cloudfoundry-incubator/cf-abacus-broker/wiki/Using-the-Project)
