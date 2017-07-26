@@ -112,4 +112,4 @@ The steps below describe the procedure for deploying the Abacus Broker.
 
 # Next Step
 
-[Using the Broker](https://github.com/SAP/cf-abacus-broker/wiki/Using-the-Broker)
+[Using the Project](/Using-the-Project)
