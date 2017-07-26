@@ -85,8 +85,12 @@ The steps below describe the procedure for deploying the Abacus Broker.
    uaac client add abacus-broker -s <secret> --authorized_grant_types client_credentials --authorities clients.admin,clients.write --scope clients.write,clients.admin
    uaac client add abacus-service-dashboard -s <secret> --authorized_grant_types authorization_code,refresh_token --redirect_uri 'https://*abacus-service-dashboard.<mydomain>/manage/instances/*' --authorities abacus.usage.read,abacus.usage.write,uaa.none --scope openid,cloud_controller_service_permissions.read,cloud_controller.read,abacus.usage.read,abacus.usage.write
    ```
-
+   
    Please take care to update the secrets of the clients above.
+
+   The UAA clients name and secret must match the values provided in the manifest. The dashboard UAA client's `redirect_uri` must match the host chosen for the dashboard application.
+
+   You can run `uaac client add <client_name> -i` to create the UAA client interactively.
 
 1. Run the following commands:
 
