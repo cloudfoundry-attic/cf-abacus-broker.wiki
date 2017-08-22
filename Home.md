@@ -1,16 +1,16 @@
 # Overview
 
-Abacus provides usage metering and aggregation for Cloud Foundry (CF) services. Refer the [documentation](https://github.com/cloudfoundry-incubator/cf-abacus/wiki) for an overview on Abacus and familiarize yourself with the required concepts. 
+Abacus provides usage metering and aggregation for Cloud Foundry (CF) services. Refer to the [documentation](https://github.com/cloudfoundry-incubator/cf-abacus/wiki) for an overview on Abacus and to familiarize yourself with the required concepts. 
 
-Like with other CF Services, you can find an Abacus service in the Service Marketplace. 
+As with other CF Services, you can find the Abacus service in the Service Marketplace. 
 
-You need to create an instance of the Abacus service and bind the resource provider application to the instance. Abacus Broker then creates a template Abacus plans and UAA clients.
+You need to create an instance of the Abacus service and bind the resource provider application to the instance. The Abacus broker then creates a template Abacus plan and UAA clients.
 
 The Abacus Service dashboard provides user interface to define and manage the resource provider plans.
 
 # Limitations
 
-The current implementation of the Broker, supports only secured Abacus installations.
+The current implementation of the broker supports only secured Abacus installations.
 
 # Next Steps:
 
