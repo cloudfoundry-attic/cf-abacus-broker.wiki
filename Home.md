@@ -1,6 +1,6 @@
 # Overview
 
-Abacus provides usage metering and aggregation for Cloud Foundry (CF) services. Refer to the [documentation](https://github.com/cloudfoundry-incubator/cf-abacus/wiki) for an overview on Abacus and to familiarize yourself with the required concepts. 
+Abacus provides usage metering and aggregation for Cloud Foundry (CF) services. Refer to the [documentation](https://github.com/cloudfoundry-incubator/cf-abacus/wiki) for an overview of Abacus and to familiarize yourself with the required concepts. 
 
 As with other CF Services, you can find the Abacus service in the Service Marketplace. 
 
