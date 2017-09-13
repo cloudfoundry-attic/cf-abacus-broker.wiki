@@ -1,6 +1,6 @@
 When you have an application or service which is ready to send metering data, you can follow the steps below. You can refer to the [broker test app](https://github.com/cloudfoundry-incubator/cf-abacus-broker/blob/master/test/broker/src/test/test-app/app.js) as an example.
 
-A [demo video](https://www.youtube.com/watch?v=xrpxL0Z687o) showing the steps below is also available.
+A [demo video](https://www.youtube.com/watch?v=xrpxL0Z687o) showing the steps described below is also available.
 
 #### 1. Create a Service Instance
 
