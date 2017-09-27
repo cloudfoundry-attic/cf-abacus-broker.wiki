@@ -32,6 +32,8 @@ The dashboard shows the metering plan for the resource provider application that
   <li> Navigate to a metric to maintain the details of the metric and its relevant functions - <i>meter</i>, <i>accumulate</i>, <i>aggregate</i>, and <i>summarize</i>.  </li>
 </ol> 
 
+_**Note:**_ The abacus wiki provides [sample plans](https://github.com/cloudfoundry-incubator/cf-abacus/wiki/Sample-Plans). If you decide to use them keep in mind that you don't need to convert the plan toString() as this is done implicitly by the dashboard for you.
+
 #### 4. Submit Your Usage
 
 In order to submit a usage document, use the [insert method](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/doc/api.md#method-insert), described in the API doc with the URL of the Usage Event Collector. You can see the structure of the data which is to be sent through a Usage Document here. See [Submitting Usage](https://github.com/cloudfoundry-incubator/cf-abacus/wiki/Submitting-Usage).
