@@ -2,6 +2,8 @@ When you have an application or service which is ready to send metering data, yo
 
 A [demo video](https://www.youtube.com/watch?v=xrpxL0Z687o) showing the steps described below is also available.
 
+You can also see the [Metering with Abacus Simple Demo](https://github.com/cloudfoundry-incubator/cf-abacus-broker/blob/master/demo/java-demo-client/README.md) project on how to send usage data to Abacus to meter the usage of a service or application. The README.md explains what the demo does, how to build and run it, how to use its UI, some hints on implementations, as well as some basic information about Abacus and the most important terms related to the submission of usage data.
+
 #### 1. Create a Service Instance
 
 In order to create the service you need to run the following commands:
