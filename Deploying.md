@@ -95,7 +95,8 @@ The steps below describe the procedure for deploying the Abacus Broker.
 1. Run the following commands:
 
    ```js
-   export ABACUS_ROOT=<absolute path to cf-abacus-broker>/abacus/
+   export ADDITIONAL_PACK_DIR="abacus/lib"
+   export ABACUS_ROOT=`pwd`
    cd lib/cf/broker
    npm install
    npm run cfpack
