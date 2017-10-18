@@ -1,16 +1,15 @@
 # Service instance
 
-## Create
+## Manage
 
-In order to create the service you need to run the following commands:
+In order to manage a service you could use the following commands:
 
 * `cf marketplace`  
 This lists all the services available to your organization and space.
 
-* `cf create-service metering standard <myservice>`, where `<myservice>` is the name of your service. The service name has to be unique for your space.   
-With this step three empty plans will be created. 
+* `cf create-service metering standard <myservice>`, where `<myservice>` is the name of your service. <br /> The service name has to be unique for your space. With this command three sample empty plans will be created.
 
-* `cf create-service metering standard <myservice> -c <my metering plan configuration>` <sup>[1](#footnote1)</sup>
+* `cf create-service metering standard <myservice> -c <my metering plan configuration>` <sup>[1](#footnote1)</sup> <br />
 
 * `cf bind-service <myapp> <myservice>`, where `<myapp>` is the name of your application.  
 This binds the service instance to your application.
@@ -56,10 +55,9 @@ The dashboard shows the metering plan for the resource provider application that
 1. Navigate to a metric to maintain the details of the metric and its relevant functions - meter, accumulate, aggregate and summarize
 
 ## References
+<a name="footnote1">1</a>. _Metering plan configuration_ is either inline or in a file on your local file system. The plan should be a valid JSON with a list of plans. For now only one metering plan is supported as a first element and it should be compliant to [the following schema](https://github.com/cloudfoundry-incubator/cf-abacus/blob/186cf2892ebfe2f64a1accd1f176a447dbf907f4/lib/config/schemas/src/metering-plan.js#L37-L41). <br />For example:
 
-<a name="footnote1">1</a>. _Metering plan configuration_ is either inline or in a file on your local file system. The plan should be a valid JSON which is compliant to [the following schema](https://github.com/cloudfoundry-incubator/cf-abacus/blob/186cf2892ebfe2f64a1accd1f176a447dbf907f4/lib/config/schemas/src/metering-plan.js#L37-L41). For example:
-
-```
+```json
  {
    "plans": [
      {
