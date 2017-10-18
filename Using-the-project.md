@@ -8,7 +8,9 @@ In order to create the service you need to run the following commands:
 This lists all the services available to your organization and space.
 
 * `cf create-service metering standard <myservice>`, where `<myservice>` is the name of your service. The service name has to be unique for your space.   
-With this step three empty plans will be created.
+With this step three empty plans will be created. 
+
+* `cf create-service metering standard <myservice> -c <my metering plan configuration>` <sup>[1](#footnote1)</sup>
 
 * `cf bind-service <myapp> <myservice>`, where `<myapp>` is the name of your application.  
 This binds the service instance to your application.
@@ -16,6 +18,7 @@ This binds the service instance to your application.
 * `cf restart <myapp>`  
 This updates your environment and enables your app to access the service instance.
 
+* `cf update-service <myservice> -c <my metering plan configuration>` <sup>[1](#footnote1)</sup>
 
 ## Delete
 
@@ -51,3 +54,36 @@ The dashboard shows the metering plan for the resource provider application that
 1. On the Measures tab, the application developer can add/edit/delete the Measures for the metering plan.
 1. On the Metrics tab, the application developer can add/edit/delete the Metrics for the metering plan.
 1. Navigate to a metric to maintain the details of the metric and its relevant functions - meter, accumulate, aggregate and summarize
+
+## References
+
+<a name="footnote1">1</a>. _Metering plan configuration_ is either inline or in a file on your local file system. The plan should be a valid JSON which is compliant to [the following schema](https://github.com/cloudfoundry-incubator/cf-abacus/blob/186cf2892ebfe2f64a1accd1f176a447dbf907f4/lib/config/schemas/src/metering-plan.js#L37-L41). For example:
+
+```
+ {
+   "plans": [
+     {
+       "plan": {
+         "plan_id": "standard-object-storage",
+         "measures": [
+           {
+             "name": "storage",
+             "unit": "BYTE"
+           }
+         ],
+         "metrics": [
+           {
+             "name": "storage",
+             "unit": "GIGABYTE",
+             "type": "discrete",
+             "meter": "(m) => new BigNumber(m.storage).div(1073741824).toNumber()",
+             "accumulate": "(a, qty, start, end, from, to, twCell) => end < from || end >= to ? null : Math.max(a, qty)"
+           }
+         ]
+       }
+     }
+   ]
+ }
+```
+
+
