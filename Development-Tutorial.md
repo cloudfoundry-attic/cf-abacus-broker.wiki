@@ -10,10 +10,8 @@ In order to create the service you need to run the following commands:
 
 * `cf marketplace`  
 
-* `cf create-service metering standard <myservice>`, where `<myservice>` is the name of your service. The service name has to be unique for your space.   
-With this step three empty plans will be created.
-
-* To create a service with your own custom plan see the third command listed under [Create](https://github.com/cloudfoundry-incubator/cf-abacus-broker/wiki/Using-the-Project#create).
+* `cf create-service metering standard <myservice>`, where `<myservice>` is the name of your service. <br/>
+ℹ️  You could also provide your metering plan configuration via the `-c` option of `cf create-service` command as described under [Using-the-Project](https://github.com/cloudfoundry-incubator/cf-abacus-broker/wiki/Using-the-Project#manage).
 
 #### 2. Bind the Service to Your Application
 
@@ -26,7 +24,7 @@ To update your environment and enable your app to access the service instance, e
 
 #### 3. Edit your metering plans
 
-I. In the Dashboard
+I. From the Dashboard
 
 The dashboard shows the metering plan for the resource provider application that is bound to the service instance. The metering plan has a sample Measure and a sample Metric.  
 
@@ -42,7 +40,7 @@ _**Note:**_ The abacus wiki provides [sample plans](https://github.com/cloudfoun
 
 II. Using the CF CLI
 
-To update your metering plan using the cf CLI use the last command described under [Create](https://github.com/cloudfoundry-incubator/cf-abacus-broker/wiki/Using-the-Project#create).
+To update your metering plan using the cf CLI use the `cf update-service` command described under [Using-the-Project](https://github.com/cloudfoundry-incubator/cf-abacus-broker/wiki/Using-the-Project#manage).
 
 #### 4. Submit Your Usage
 
