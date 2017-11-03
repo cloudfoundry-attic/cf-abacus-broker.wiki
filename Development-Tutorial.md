@@ -2,7 +2,7 @@ When you have an application or service which is ready to send metering data, yo
 
 Two demo videos showing the steps below are also available:
 
-* A [demo video](https://www.youtube.com/watch?v=xrpxL0Z687o) showing how to update your metering plan in the dashboard.
+* A [demo video](https://www.youtube.com/watch?v=H8xAboBY6yg) showing how to update your metering plan in the dashboard.
 * A [demo video](https://www.youtube.com/watch?v=YxnE6ucYQus) showing how to create and update your metering service instance plan definition via the command line.
 
 You can also see the [Metering with Abacus Simple Demo](https://github.com/cloudfoundry-incubator/cf-abacus-broker/blob/master/demo/java-demo-client/README.md) project on how to send usage data to Abacus to meter the usage of a service or application. The README.md explains what the demo does, how to build and run it, how to use its UI, some hints on implementations, as well as some basic information about Abacus and the most important terms related to the submission of usage data.
