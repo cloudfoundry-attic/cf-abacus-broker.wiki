@@ -19,6 +19,10 @@ There can be two different roles for resource providers:
 # Flows
 The Abacus Broker supports the following flows:
 
+* [Provision Resource Provider](provision-resource-provider)
+* [Edit Plan](edit-plan)
+* [De-provision Resource Provider](de-provision-resource-provider)
+
 ## Provision Resource Provider
 1. Create service instance
 
@@ -97,7 +101,7 @@ The Abacus Broker supports the following flows:
 
 [![Demo video](https://img.youtube.com/vi/mJilszUPsWY/0.jpg)](http://www.youtube.com/watch?v=mJilszUPsWY)
 
-## Edit plan
+## Edit Plan
 1. Via dashboard
 
     1. Open dashboard
