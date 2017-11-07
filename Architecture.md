@@ -1,3 +1,5 @@
+![Architecture](images/architecture.png)
+
 # Roles
 
 There can be two different roles for resource providers:
