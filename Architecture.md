@@ -1,4 +1,4 @@
-![Architecture](images/architecture.png){:height="1000px" width="600px"} 
+![Architecture](images/architecture.png)
 
 # Roles
 
