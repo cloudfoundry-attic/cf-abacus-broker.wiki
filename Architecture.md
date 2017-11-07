@@ -1,4 +1,4 @@
-![Architecture](images/architecture.png)<!-- .element height="100%" width="100%" -->
+![Architecture](images/architecture.png)<!-- .element height="200%" width="200%" -->
 
 # Roles
 
