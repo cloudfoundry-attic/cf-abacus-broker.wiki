@@ -1,5 +1,3 @@
-![Architecture](images/architecture.png)
-
 # Roles
 
 There can be two different roles for resource providers:
@@ -17,6 +15,8 @@ There can be two different roles for resource providers:
 * creates service instance with service-specific plans configuration
 * update service instance with service-specific plans configuration
 * binds service instance to Resource Provider
+
+![Architecture](images/architecture.png)
 
 # Flows
 The Abacus Broker supports the following flows:
