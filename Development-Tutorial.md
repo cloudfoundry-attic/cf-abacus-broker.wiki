@@ -43,7 +43,7 @@ _**Note:**_ The abacus wiki provides [sample plans](https://github.com/cloudfoun
 
 II. Using the CF CLI
 
-To update your metering plan using the cf CLI use the `cf update-service` command ас described under [Using-the-Project](https://github.com/cloudfoundry-incubator/cf-abacus-broker/wiki/Using-the-Project#manage).
+To update your metering plan using the cf CLI use the `cf update-service` command as described under [Using-the-Project](https://github.com/cloudfoundry-incubator/cf-abacus-broker/wiki/Using-the-Project#manage).
 
 #### 4. Submit Your Usage
 
