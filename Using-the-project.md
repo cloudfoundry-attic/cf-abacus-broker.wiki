@@ -19,6 +19,39 @@ This updates your environment and enables your app to access the service instanc
 
 * `cf update-service <myservice> -c <my metering plan configuration>` <sup>[1](#footnote1)</sup>
 
+### Plan Configuration
+
+Metering plan configuration can be provided inline command line, or in a file on your local file system. Only one metering plan is supported. 
+
+The following [schema](https://github.com/cloudfoundry-incubator/cf-abacus/blob/186cf2892ebfe2f64a1accd1f176a447dbf907f4/lib/config/schemas/src/metering-plan.js#L37-L41) is used:
+
+```json
+ {
+   "plans": [
+     {
+       "plan": {
+         "plan_id": "standard-object-storage",
+         "measures": [
+           {
+             "name": "storage",
+             "unit": "BYTE"
+           }
+         ],
+         "metrics": [
+           {
+             "name": "storage",
+             "unit": "GIGABYTE",
+             "type": "discrete",
+             "meter": "(m) => new BigNumber(m.storage).div(1073741824).toNumber()",
+             "accumulate": "(a, qty, start, end, from, to, twCell) => end < from || end >= to ? null : Math.max(a, qty)"
+           }
+         ]
+       }
+     }
+   ]
+ }
+```
+
 ## Delete
 
 In order to delete the service you need to execute the following commands:
@@ -53,35 +86,3 @@ The dashboard shows the metering plan for the resource provider application that
 1. On the Measures tab, the application developer can add/edit/delete the Measures for the metering plan.
 1. On the Metrics tab, the application developer can add/edit/delete the Metrics for the metering plan.
 1. Navigate to a metric to maintain the details of the metric and its relevant functions - meter, accumulate, aggregate and summarize
-
-## References
-<a name="footnote1">1</a>. _Metering plan configuration_ is either inline or in a file on your local file system. The plan should be a valid JSON with a list of plans. For now only one metering plan is supported as a first element and it should be compliant to [the following schema](https://github.com/cloudfoundry-incubator/cf-abacus/blob/186cf2892ebfe2f64a1accd1f176a447dbf907f4/lib/config/schemas/src/metering-plan.js#L37-L41). <br />For example:
-
-```json
- {
-   "plans": [
-     {
-       "plan": {
-         "plan_id": "standard-object-storage",
-         "measures": [
-           {
-             "name": "storage",
-             "unit": "BYTE"
-           }
-         ],
-         "metrics": [
-           {
-             "name": "storage",
-             "unit": "GIGABYTE",
-             "type": "discrete",
-             "meter": "(m) => new BigNumber(m.storage).div(1073741824).toNumber()",
-             "accumulate": "(a, qty, start, end, from, to, twCell) => end < from || end >= to ? null : Math.max(a, qty)"
-           }
-         ]
-       }
-     }
-   ]
- }
-```
-
-
