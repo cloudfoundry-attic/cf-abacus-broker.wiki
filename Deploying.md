@@ -47,10 +47,12 @@ The steps below describe the procedure for deploying the Abacus Broker.
    CF_CLIENT_SECRET: <secret>
    CF_COOKIE_SECRET: <cookie secret>
    CONF: <abacus profile>
-   DEBUG: abacus-*
+   DEBUG: e-abacus-*
    NODE_TLS_REJECT_UNAUTHORIZED: 0
    PROVISIONING: abacus-provisioning-plugin
    ```
+
+   [Deploying Custom Themes for Dashboard](https://github.com/cloudfoundry-incubator/cf-abacus-broker/wiki/Deploying-Custom-Themes-for-Dashboard) **(Optional)**
 
 1. Create a security group (_optional_)
 
