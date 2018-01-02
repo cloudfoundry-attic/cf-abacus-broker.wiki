@@ -1,8 +1,8 @@
-The steps below describe the procedure for having `Custom Themes in Dashboard`.
+The steps below describe the procedure for providing `Custom Themes in Dashboard` during deployment and at runtime using the user interface
 
 **During Deployment:**
 
-1. Go to dashboard's `src/webapp/resources` folder. Edit `themeMapping.json` as follows:
+1. Go to `src/webapp/resources` folder of the dashboard. Update `themeMapping.json` with details as shown below:
 
    ```js
    // Sample data
@@ -21,22 +21,23 @@ The steps below describe the procedure for having `Custom Themes in Dashboard`.
    }
    ```
 
-   The above `JSON` requires two new directories to be created, namely dir1 and dir2(It can be given user friendly 
-   names). Place the theme files in their respective directories.
+   The `JSON` mentioned above requires two new directories to be created, namely dir1 and dir2(You can provide any 
+   user friendly names). Place the theme files in their respective directories.
 
-1. Append following two keys in the dashboard's `manifest.yml`:
+1. Append `manifest.yml file` of the dashboard with the following keys:
    ```
    PRE_PROVIDED_DEFAULT_THEME_NAME: theme1
    ENABLE_UPLOAD_THEME_FEATURE: true
    ```
-   `PRE_PROVIDED_DEFAULT_THEME_NAME` key sets the theme1 as default Theme for the `Dashboard` application. And 
-   `ENABLE_UPLOAD_THEME_FEATURE` keys enables the user to upload files through `Dashboard's User Interface` at run 
-    time. It can be set to false to switch off the upload feature. 
+   The `PRE_PROVIDED_DEFAULT_THEME_NAME` key sets the theme1 as the default theme for the `Dashboard` application. 
+   The `ENABLE_UPLOAD_THEME_FEATURE` keys enables the user to upload files through `Dashboard's User Interface` at 
+   runtime. If you don't want the upload feature you can set key as false. 
 
-**Through User Interface[At Run Time]:**
+**Through User Interface[At runtime]:**
 
-1. If `ENABLE_UPLOAD_THEME_FEATURE` is set to true `manifest.yml`, then Themes can be uploaded/applied through 
-   Dashboard's User Interface. The uploaded/applied Themes will be saved in LoggedIn Users's profile.
+1. If `ENABLE_UPLOAD_THEME_FEATURE` is set to true in the `manifest.yml`, then themes can be uploaded/applied 
+   through the dashboard's User Interface. The uploaded/applied themes will be saved in the profile of the logged 
+   user.
 
 
 
