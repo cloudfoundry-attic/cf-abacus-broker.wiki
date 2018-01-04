@@ -35,9 +35,27 @@ Execute `cf update-service <myservice> -c <metering plan configuration>` <sup>[1
 
 ### Abacus Broker Dashboard
 
-The dashboard shows the metering plan for the resource provider application that is bound to the service instance. The metering plan has a sample Measure and a sample Metric.
+🚨 To use the service dashboard first bind an application to your Abacus service instance. 🚨 
 
-The Dashboard allows you to:
+Get the dashboard URL:
+```bash
+cf service <metering-service>
+
+Showing info of service <metering-service> in org <org> / space <space> as <user> ...
+
+name:            <metering-service>
+service:         metering
+bound apps:      <myapp>
+tags:
+plan:            standard
+description:     Resource consumption service based on cf-abacus
+documentation:
+dashboard:       <url>
+```
+
+Log on using the dashboard url above.
+
+The dashboard shows the metering plan for the resource provider application that is bound to the service instance. The metering plan has a sample Measure and a sample Metric. It allows you to:
 * (Navigate to metering plan) maintain the Measures and Metrics of the metering plan
 * (Measures tab) add/edit/delete the Measures for the metering plan
 * (Metrics tab) add/edit/delete the Metrics for the metering plan
