@@ -8,7 +8,7 @@ Example applications:
    * [Java](https://github.com/cloudfoundry-incubator/cf-abacus-broker/blob/master/demo/java-demo-client/README.md) project on how to send usage data to Abacus and how to get report back.
    * [Node.js](https://github.com/cloudfoundry-incubator/cf-abacus-broker/blob/master/test/broker/src/test/app-utils/test-app/app.js) example application that can re-send metering data
 
-# Using Abacus Broker
+# Step-by-step
 
 ## 1. Create and Bind Service Instance
 
