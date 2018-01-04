@@ -109,6 +109,10 @@ The [default plan schema](https://github.com/cloudfoundry-incubator/cf-abacus/bl
              "accumulate": "(a, qty, start, end, from, to, twCell) => end < from || end >= to ? null : Math.max(a, qty)"
            }
          ]
+       },
+       "resource_provider": {
+         "service_name": "<name_of_your_service>",
+         "service_plan_name": "<name_of_your_service_plan>"
        }
      }
    ]
