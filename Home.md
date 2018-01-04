@@ -15,6 +15,5 @@ The current implementation of the broker supports only secured Abacus installati
 # Next Steps:
 
 [Deploying the Broker](../wiki/Deploying)  
-[Using the Project](../wiki/Using-the-Project)  
+[Development Tutorial](../wiki/Development-Tutorial)  
 [Endpoints](../wiki/Endpoints)
-
