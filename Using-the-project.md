@@ -9,7 +9,7 @@ This lists all the services available to your organization and space.
 
 * `cf create-service metering standard <myservice>`, where `<myservice>` is the name of your service. <br /> The service name has to be unique for your space. With this command three sample empty plans will be created.
 
-* `cf create-service metering standard <myservice> -c <my metering plan configuration>` <sup>[1](#footnote1)</sup> <br />
+* `cf create-service metering standard <myservice> -c <my metering plan configuration>` <sup>[1](#plan-configuration)</sup> <br />
 
 * `cf bind-service <myapp> <myservice>`, where `<myapp>` is the name of your application.  
 This binds the service instance to your application.
@@ -17,7 +17,7 @@ This binds the service instance to your application.
 * `cf restart <myapp>`  
 This updates your environment and enables your app to access the service instance.
 
-* `cf update-service <myservice> -c <my metering plan configuration>` <sup>[1](#footnote1)</sup>
+* `cf update-service <myservice> -c <my metering plan configuration>` <sup>[1](#plan-configuration)</sup>
 
 ### Plan Configuration
 
