@@ -1,5 +1,5 @@
 [Abacus Broker: Overview](../wiki)
   * [Architecture](Architecture)
   * [Deploying the Broker](../wiki/Deploying)
-  * [Endpoints](../wiki/Endpoints)
   * [Development Tutorial](../wiki/Development-Tutorial)
+  * [Endpoints](../wiki/Endpoints)
