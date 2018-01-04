@@ -68,7 +68,7 @@ You can use the configuration in `create-service` and `update-service` commands.
 
 ## Plan Configuration
 
-The following [schema](https://github.com/cloudfoundry-incubator/cf-abacus/blob/186cf2892ebfe2f64a1accd1f176a447dbf907f4/lib/config/schemas/src/metering-plan.js#L37-L41) is used:
+The [default plan schema](https://github.com/cloudfoundry-incubator/cf-abacus/blob/186cf2892ebfe2f64a1accd1f176a447dbf907f4/lib/config/schemas/src/metering-plan.js#L37-L41) can be embedded in plan config:
 
 ```json
  {
