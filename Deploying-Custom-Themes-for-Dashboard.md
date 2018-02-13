@@ -1,4 +1,4 @@
-The steps below describe the procedure for providing `Custom Themes in Dashboard` during deployment and at runtime using the user interface
+The steps below describe the procedure for providing `Custom Themes in Dashboard` during deployment and at runtime using the user interface.
 
 **During Deployment:**
 
@@ -22,15 +22,15 @@ The steps below describe the procedure for providing `Custom Themes in Dashboard
    ```
 
    The `JSON` mentioned above requires two new directories to be created, namely dir1 and dir2(You can provide any 
-   user friendly names). Place the theme files in their respective directories.
+   user-friendly names). Place the theme files in their respective directories.
 
-1. Append `manifest.yml file` of the dashboard with the following keys:
+1. Append `manifest.yml file` to the dashboard with the following keys:
    ```
    PRE_PROVIDED_DEFAULT_THEME_NAME: theme1
    ENABLE_UPLOAD_THEME_FEATURE: true
    ```
    The `PRE_PROVIDED_DEFAULT_THEME_NAME` key sets the theme1 as the default theme for the `Dashboard` application. 
-   The `ENABLE_UPLOAD_THEME_FEATURE` keys enables the user to upload files through `Dashboard's User Interface` at 
+   The `ENABLE_UPLOAD_THEME_FEATURE` keys enable the user to upload files through `Dashboard's User Interface` at 
    runtime. If you don't want the upload feature you can set key as false. 
 
 **Through User Interface[At runtime]:**
