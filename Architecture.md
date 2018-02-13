@@ -33,7 +33,7 @@ The Abacus Broker supports the following flows:
 1. Create plans
 
    The plan id follows the format `<RESOURCE_PROVIDER_ID>-<RESOURCE_ID>`. This provides the ability to discover plans.
-   The plans definition could be supplied via a command line parameter and should match the following format.
+   The plans definition could be supplied via a command line parameter and should match the following format:
    ```json
     {
       "plans": [
@@ -99,17 +99,19 @@ The Abacus Broker supports the following flows:
 
 1. Access dashboard
 
-   The broker returns dashboard URL pointing to the UI and containing the service instance ID. For this to work we use a dashboard client, whose credentials are shared between broker and UI. Credentials also contains a `resource_id` and list of plans associated to it.
+The broker returns a dashboard URL, which points to the UI and contains the service instance ID. In order to return a  working URL, we use a dashboard client, whose credentials are shared between the broker and the UI. Credentials also contain a `resource_id` and list of plans associated to it.
 
 [![Demo video](https://img.youtube.com/vi/mJilszUPsWY/0.jpg)](http://www.youtube.com/watch?v=mJilszUPsWY)
 
 ## Edit Plan
 1. Via dashboard
 
-    1. Open dashboard
-    1. Find all resource providers
+   1. Open dashboard
+   2. Find all resource providers
+
       The dashboard does plan discovery by looking up all services created with Abacus broker.
-    1. Open plan(s) for resource provider
+
+   3. Open plan(s) for resource provider
 
       Since the service instance id is also the plan id we can directly reach Abacus to fetch the plan and display/edit it.
 1. Via command line
